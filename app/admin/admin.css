@@ -22,9 +22,9 @@
 }
 
 .admin-section-title {
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.02em;
   color: #1a202c;
 }
@@ -53,7 +53,7 @@
   border-radius: 0.65rem;
   background: #f4f7f6;
   padding: 0.75rem 0.9rem;
-  font-family: 'DM Sans', system-ui, sans-serif;
+  font-family: 'Inter', system-ui, sans-serif;
   font-size: 1rem;
   color: #1a202c;
   transition: border-color 140ms ease, box-shadow 140ms ease;
@@ -83,7 +83,7 @@
   align-items: center;
   justify-content: center;
   border-radius: 0.65rem;
-  font-family: 'DM Sans', system-ui, sans-serif;
+  font-family: 'Inter', system-ui, sans-serif;
   font-size: 0.9rem;
   font-weight: 600;
   padding: 0.7rem 1.1rem;
@@ -300,9 +300,9 @@
 }
 
 .preview-brand {
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.02em;
 }
 
@@ -357,9 +357,9 @@
 }
 
 .preview-title {
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: clamp(1.75rem, 4vw, 2.75rem);
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.03em;
   line-height: 1.15;
   color: #1a202c;
@@ -412,9 +412,9 @@
 
 .preview-exec__question {
   margin-bottom: 0.65rem;
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 1.1rem;
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.35;
 }
 
@@ -512,18 +512,18 @@
   margin-bottom: 0.85rem;
   padding-bottom: 0.45rem;
   border-bottom: 1px solid rgba(26, 32, 44, 0.1);
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 1.55rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.02em;
   color: #1a202c;
 }
 
 .preview-section h3 {
   margin-bottom: 0.65rem;
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 1.2rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #1a202c;
 }
 
@@ -563,9 +563,9 @@
 
 .preview-at-a-glance__label {
   margin: 0 0 0.55rem;
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 0.95rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.01em;
   text-transform: none;
   color: #9a3412;
@@ -759,9 +759,9 @@
 
 .preview-pullquote p {
   margin: 0;
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: clamp(1.25rem, 2.4vw, 1.65rem);
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.35;
   letter-spacing: -0.02em;
   color: #1a202c;
@@ -802,9 +802,9 @@
 
 .preview-tool h3 {
   margin-top: 0.25rem;
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .preview-tool p {
@@ -828,9 +828,9 @@
   margin-bottom: 0.85rem;
   padding-bottom: 0.45rem;
   border-bottom: 1px solid rgba(26, 32, 44, 0.1);
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 1.55rem;
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .preview-definitions__row {
@@ -846,8 +846,8 @@
 }
 
 .preview-definitions dt {
-  font-family: Syne, system-ui, sans-serif;
-  font-weight: 800;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-weight: 700;
   color: #00566b;
 }
 
@@ -922,14 +922,14 @@
   border-radius: 999px;
   background: linear-gradient(145deg, #00b4d8, #ff6b4a);
   color: #fff;
-  font-family: Syne, system-ui, sans-serif;
-  font-weight: 800;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-weight: 700;
 }
 
 .preview-author__name {
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .preview-author__role {
@@ -1250,7 +1250,7 @@ a.admin-btn-primary {
 }
 
 .draft-visual-editor {
-  font-family: 'DM Sans', system-ui, sans-serif !important;
+  font-family: 'Inter', system-ui, sans-serif !important;
   font-size: 1rem !important;
   line-height: 1.65 !important;
   overflow-y: auto;
@@ -1285,18 +1285,18 @@ a.admin-btn-primary {
 
 .draft-visual-editor h2 {
   margin: 0.85rem 0 0.45rem;
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 1.45rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.02em;
   color: #1a202c;
 }
 
 .draft-visual-editor h3 {
   margin: 0.75rem 0 0.35rem;
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #1a202c;
 }
 
@@ -1329,9 +1329,9 @@ a.admin-btn-primary {
   margin: 0.85rem 0;
   padding: 0.45rem 0 0.45rem 0.95rem;
   border-left: 4px solid #ff6b4a;
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 1.2rem;
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.35;
   letter-spacing: -0.02em;
   color: #1a202c;
@@ -1402,9 +1402,9 @@ a.admin-btn-primary {
 
 .draft-at-a-glance__label {
   margin: 0 0 0.45rem;
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 0.95rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.01em;
   text-transform: none;
   color: #9a3412;

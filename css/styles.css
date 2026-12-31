@@ -1,5 +1,5 @@
 /* abcGEO — shared styles */
-@import url('https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap');
 
 :root {
   --bg: #FAF9F6;
@@ -20,8 +20,8 @@
   --border: rgba(45, 55, 72, 0.12);
   --shadow-coral: 0 12px 32px rgba(255, 107, 74, 0.12);
   --shadow-cyan: 0 12px 32px rgba(0, 180, 216, 0.12);
-  --font-display: 'Syne', sans-serif;
-  --font-body: 'DM Sans', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 }
 
@@ -103,7 +103,7 @@ img {
   align-items: baseline;
   gap: 0.15rem;
   font-family: var(--font-display);
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1.35rem;
   letter-spacing: -0.03em;
 }
@@ -276,7 +276,7 @@ img {
 
 .section-title {
   font-size: clamp(1.75rem, 3vw, 2.4rem);
-  font-weight: 800;
+  font-weight: 700;
   margin: 0 0 0.75rem;
 }
 
@@ -330,7 +330,7 @@ img {
 
 .brand-mark {
   font-family: var(--font-display);
-  font-weight: 800;
+  font-weight: 700;
   font-size: clamp(2.8rem, 7vw, 4.5rem);
   letter-spacing: -0.04em;
   margin: 0 0 1rem;
@@ -414,7 +414,7 @@ img {
 .op {
   font-family: var(--font-display);
   font-size: 1.75rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--orange);
   text-align: center;
   padding-bottom: 0.55rem;
@@ -661,7 +661,7 @@ img {
 
 .pipeline-verb {
   font-family: var(--font-display);
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1.2em;
   line-height: 1.2;
   text-transform: uppercase;
@@ -1272,7 +1272,7 @@ img {
 /* Specificity must beat `.hero p` so the brand line stays display-sized. */
 .hero .type-card .type-line {
   font-family: var(--font-display);
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.03em;
   font-size: clamp(2.5rem, 8.5vw, 5.5rem);
   line-height: 1.1;
@@ -1364,7 +1364,7 @@ img {
 .hero .domino-block {
   display: inline-block;
   font-family: var(--font-display);
-  font-weight: 800;
+  font-weight: 700;
   font-size: clamp(2rem, 6.5vw, 3.5rem);
   line-height: 1;
   letter-spacing: -0.03em;
@@ -1920,7 +1920,8 @@ img {
 
 .research-card .concept {
   margin: 0 0 1.25rem;
-  color: var(--muted-aaa);
+  font-family: var(--font-body);
+  color: #334155;
   font-size: 0.92rem;
 }
 
@@ -1972,10 +1973,11 @@ img {
 
 .stat-value {
   font-family: var(--font-display);
-  font-weight: 800;
+  font-weight: 700;
   font-size: 1.45rem;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
   color: var(--text);
 }
 
@@ -1988,8 +1990,9 @@ img {
 
 .stat p {
   margin: 0.3rem 0 0.35rem;
+  font-family: var(--font-body);
   font-size: 0.9rem;
-  color: var(--muted-aaa);
+  color: #334155;
 }
 
 .stat-source {
@@ -2931,10 +2934,11 @@ img {
 
 .metric-badge__value {
   font-family: var(--font-display);
-  font-weight: 800;
+  font-weight: 700;
   font-size: clamp(2rem, 4vw, 2.65rem);
   letter-spacing: -0.03em;
-  line-height: 1;
+  line-height: 1.05;
+  font-variant-numeric: tabular-nums;
   color: #F8FAFC;
   margin: 0 0 0.55rem;
 }
@@ -3074,7 +3078,7 @@ img {
   margin: 2.25rem 0 1rem;
   font-family: var(--font-display);
   font-size: clamp(1.45rem, 2.8vw, 1.85rem);
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.2;
   color: var(--text);
@@ -3128,7 +3132,7 @@ img {
   gap: 0.4rem;
   margin-right: 0.35rem;
   font-family: var(--font-display);
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.01em;
 }
 
@@ -3150,7 +3154,7 @@ img {
   margin: 1.75rem 0 1rem;
   font-family: var(--font-display);
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--text);
 }
@@ -4319,7 +4323,7 @@ img {
   margin: 0;
   font-family: var(--font-display);
   font-size: clamp(1.75rem, 4vw, 2.35rem);
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.03em;
   color: var(--text);
   line-height: 1.1;

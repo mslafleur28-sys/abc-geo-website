@@ -19,10 +19,10 @@ export default async function AdminLoginPage() {
 
   return (
     <main className="mx-auto flex min-h-[80svh] max-w-md flex-col justify-center px-4 py-16">
-      <p className="font-display text-4xl font-extrabold tracking-tight text-abby-ink">
+      <p className="font-display text-4xl font-bold tracking-tight text-abby-ink">
         abc<span className="text-abby-sky-ink">GEO</span>
       </p>
-      <h1 className="mt-6 font-display text-2xl font-extrabold tracking-tight text-abby-ink">
+      <h1 className="mt-6 font-display text-2xl font-bold tracking-tight text-abby-ink">
         {setup ? 'Lock the studio' : 'Private studio'}
       </h1>
       <p className="mt-3 text-base leading-relaxed text-abby-muted">

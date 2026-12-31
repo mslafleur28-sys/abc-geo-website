@@ -15,13 +15,13 @@ export const BRAND_FONTS = [
   {
     id: 'display',
     label: 'Display',
-    stack: "'Syne', system-ui, sans-serif",
+    stack: "'Space Grotesk', system-ui, sans-serif",
     publishClass: 'font-brand-display',
   },
   {
     id: 'body',
     label: 'Body',
-    stack: "'DM Sans', system-ui, sans-serif",
+    stack: "'Inter', system-ui, sans-serif",
     publishClass: 'font-brand-body',
   },
   {

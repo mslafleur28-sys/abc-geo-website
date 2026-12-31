@@ -42,7 +42,7 @@ export const SITE_STYLING_GUIDELINES = {
     ink: '#1A202C',
     muted: '#64748B',
     success: '#00C9A7',
-    fonts: 'Syne (display) + DM Sans (body) + JetBrains Mono (labels/code)',
+    fonts: 'Space Grotesk (display) + Inter (body) + JetBrains Mono (labels/code)',
   },
   requiredPageChrome: [
     'Shared header/nav matching existing Tailwind blog posts',

@@ -14,7 +14,7 @@ export default function AdminDraftsPage() {
         <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-abby-sky-ink">
           Content workflow
         </p>
-        <h1 className="mt-2 font-display text-3xl font-extrabold tracking-tight text-abby-ink sm:text-4xl">
+        <h1 className="mt-2 font-display text-3xl font-bold tracking-tight text-abby-ink sm:text-4xl">
           Drafts
         </h1>
         <p className="mt-3 max-w-xl text-base leading-relaxed text-abby-muted">

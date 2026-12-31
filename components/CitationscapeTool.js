@@ -356,7 +356,7 @@
         }" />
           <text class="em-node__label" text-anchor="middle" fill="#F8FAFC" font-size="${
             n.kind === 'brand' ? 13 : 11
-          }" font-family="Syne, DM Sans, sans-serif" font-weight="700">${tspans}</text>
+          }" font-family="'Space Grotesk', 'Inter', sans-serif" font-weight="700">${tspans}</text>
         </g>`;
       })
       .join('');
