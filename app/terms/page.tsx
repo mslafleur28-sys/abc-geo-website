@@ -95,7 +95,7 @@ export default function TermsOfServicePage() {
             <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-abby-sky-ink">
               Legal
             </p>
-            <h1 className="mt-3 max-w-3xl font-display text-4xl font-extrabold tracking-tight text-abby-ink sm:text-5xl">
+            <h1 className="mt-3 max-w-3xl font-display text-4xl font-bold tracking-tight text-abby-ink sm:text-5xl">
               Terms of Service
             </h1>
             <p className="mt-4 max-w-2xl text-lg leading-relaxed text-abby-muted">

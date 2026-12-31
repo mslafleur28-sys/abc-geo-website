@@ -190,7 +190,7 @@ ${brief.stylisticNotes || '(none)'}
 ${guidelinesAsMarkdown()}
 
 ## Implementation requirements
-1. Produce complete, valid HTML for \`blog/${brief.slug}.html\` matching the visual language of recent Tailwind blog posts (cream background, remapped slate palette, Syne/DM Sans via the same CDN Tailwind config pattern used in the template).
+1. Produce complete, valid HTML for \`blog/${brief.slug}.html\` matching the visual language of recent Tailwind blog posts (cream background, remapped slate palette, Space Grotesk/Inter via the same CDN Tailwind config pattern used in the template).
 2. Include reading progress (if requested), sticky nav, executive answer box with the target question, A+B=GEO equation strip when requested, article body with clear H2s, author sidebar, and footer.
 3. Add JSON-LD (\`Article\` or \`TechArticle\`, \`BreadcrumbList\`, and \`FAQPage\` when FAQ schema is requested).
 4. Wire meta: title, description, canonical, Open Graph, Twitter, theme-color \`#FF6B4A\`, and brand icons (\`../assets/favicon.png\`, \`../assets/favicon.svg\`, \`../assets/apple-touch-icon.png\`).

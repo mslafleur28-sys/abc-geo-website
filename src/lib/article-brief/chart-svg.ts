@@ -64,7 +64,7 @@ export function renderChartSvg(
   const pad = 36;
   const { labels, series } = seriesFromTable(headers, rows);
   if (!labels.length) {
-    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img"><text x="50%" y="50%" text-anchor="middle" fill="#64748B" font-family="DM Sans,sans-serif" font-size="14">Add numeric rows to render this chart</text></svg>`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img"><text x="50%" y="50%" text-anchor="middle" fill="#64748B" font-family="'Inter',sans-serif" font-size="14">Add numeric rows to render this chart</text></svg>`;
   }
 
   if (kind === 'pie' || kind === 'donut') {
@@ -99,7 +99,7 @@ export function renderChartSvg(
       .slice(0, 8)
       .map(
         (label, i) =>
-          `<g transform="translate(${16},${20 + i * 18})"><rect width="10" height="10" rx="2" fill="${PALETTE[i % PALETTE.length]}"/><text x="16" y="9" font-size="11" font-family="DM Sans,sans-serif" fill="#1A202C">${escapeXml(label)}</text></g>`,
+          `<g transform="translate(${16},${20 + i * 18})"><rect width="10" height="10" rx="2" fill="${PALETTE[i % PALETTE.length]}"/><text x="16" y="9" font-size="11" font-family="'Inter',sans-serif" fill="#1A202C">${escapeXml(label)}</text></g>`,
       )
       .join('');
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escapeXml(getTableKindOption(kind).label)}">${slices.join('')}${hole}${legend}</svg>`;
@@ -147,7 +147,7 @@ export function renderChartSvg(
   if (kind === 'box') {
     const values = (series[0]?.values || []).slice().sort((a, b) => a - b);
     if (values.length < 2) {
-      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img"><text x="50%" y="50%" text-anchor="middle" fill="#64748B" font-family="DM Sans,sans-serif" font-size="14">Need at least 2 numeric values</text></svg>`;
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img"><text x="50%" y="50%" text-anchor="middle" fill="#64748B" font-family="'Inter',sans-serif" font-size="14">Need at least 2 numeric values</text></svg>`;
     }
     const q = (p: number) => {
       const idx = (values.length - 1) * p;
@@ -182,7 +182,7 @@ export function renderChartSvg(
         const bw = (Math.abs(v) / maxV) * (plotW * 0.75);
         const y = pad + i * (plotH / n) + 4;
         const h = Math.max(10, plotH / n - 8);
-        return `<rect x="${pad}" y="${y}" width="${bw}" height="${h}" rx="4" fill="${PALETTE[0]}"/><text x="${pad + 6}" y="${y + h / 2 + 4}" font-size="11" fill="#1A202C" font-family="DM Sans,sans-serif">${escapeXml(label)}</text>`;
+        return `<rect x="${pad}" y="${y}" width="${bw}" height="${h}" rx="4" fill="${PALETTE[0]}"/><text x="${pad + 6}" y="${y + h / 2 + 4}" font-size="11" fill="#1A202C" font-family="'Inter',sans-serif">${escapeXml(label)}</text>`;
       })
       .join('');
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img">${bars}</svg>`;
@@ -216,7 +216,7 @@ export function renderChartSvg(
             return `<rect x="${x}" y="${y}" width="${bw}" height="${h}" fill="${PALETTE[si % PALETTE.length]}"/>`;
           })
           .join('');
-        return `${stack}<text x="${x + bw / 2}" y="${height - 10}" text-anchor="middle" font-size="10" fill="#64748B" font-family="DM Sans,sans-serif">${escapeXml(label.slice(0, 10))}</text>`;
+        return `${stack}<text x="${x + bw / 2}" y="${height - 10}" text-anchor="middle" font-size="10" fill="#64748B" font-family="'Inter',sans-serif">${escapeXml(label.slice(0, 10))}</text>`;
       })
       .join('');
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img">${bars}</svg>`;
@@ -230,7 +230,7 @@ export function renderChartSvg(
       const x = pad + groupW * i + groupW * 0.15;
       const bw = groupW * 0.7;
       const y = pad + plotH - h;
-      return `<rect x="${x}" y="${y}" width="${bw}" height="${h}" rx="3" fill="${PALETTE[i % PALETTE.length]}"/><text x="${x + bw / 2}" y="${height - 10}" text-anchor="middle" font-size="10" fill="#64748B" font-family="DM Sans,sans-serif">${escapeXml(label.slice(0, 10))}</text>`;
+      return `<rect x="${x}" y="${y}" width="${bw}" height="${h}" rx="3" fill="${PALETTE[i % PALETTE.length]}"/><text x="${x + bw / 2}" y="${height - 10}" text-anchor="middle" font-size="10" fill="#64748B" font-family="'Inter',sans-serif">${escapeXml(label.slice(0, 10))}</text>`;
     })
     .join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img"><rect x="${pad}" y="${pad}" width="${plotW}" height="${plotH}" fill="none" stroke="#E8EEF2"/>${bars}</svg>`;

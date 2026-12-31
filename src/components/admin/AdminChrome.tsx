@@ -34,7 +34,7 @@ export default function AdminChrome({ children }: { children: ReactNode }) {
                 height={226}
                 className="h-7 w-auto rounded-md bg-white/30 px-1.5 py-0.5 object-contain backdrop-blur-sm"
               />
-              <span className="font-display text-lg font-extrabold tracking-tight text-abby-ink">
+              <span className="font-display text-lg font-bold tracking-tight text-abby-ink">
                 abc<span className="text-abby-sky-ink">GEO</span>
               </span>
               <span className="align-middle font-mono text-[10px] font-normal uppercase tracking-[0.14em] text-abby-muted">

@@ -292,7 +292,7 @@ export default function DraftEditor({ initialDraft }: DraftEditorProps) {
             <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-abby-sky-ink">
               Draft detail
             </p>
-            <h1 className="mt-1 font-display text-2xl font-extrabold tracking-tight text-abby-ink sm:text-3xl">
+            <h1 className="mt-1 font-display text-2xl font-bold tracking-tight text-abby-ink sm:text-3xl">
               {draft.title}
             </h1>
             <p className="mt-2 font-mono text-xs text-abby-muted">

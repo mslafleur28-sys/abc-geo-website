@@ -174,7 +174,7 @@ function MetricCard({
       <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">
         {label}
       </p>
-      <p className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white">
+      <p className="mt-3 font-display text-3xl font-bold tracking-tight text-white">
         {value}
       </p>
       {hint ? <p className="mt-2 text-xs text-slate-400">{hint}</p> : null}
@@ -232,7 +232,7 @@ export default async function GeneratometricsDashboardPage() {
           <p className="text-xs font-semibold uppercase tracking-[0.28em] text-cyan-300/90">
             GEO Analytics SaaS
           </p>
-          <h1 className="mt-3 font-display text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
+          <h1 className="mt-3 font-display text-4xl font-bold tracking-tight text-white sm:text-5xl">
             Generatometrics
           </h1>
           <p className="mt-3 max-w-2xl text-base text-slate-400 sm:text-lg">

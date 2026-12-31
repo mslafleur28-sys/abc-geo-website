@@ -507,14 +507,14 @@ export function buildPublishedArticleHtml(
     <meta name="theme-color" content="#FF6B4A">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
     <!-- Self-hosted article styles (CMP blocks the Tailwind Play CDN) -->
     <link rel="stylesheet" href="../css/published-article.css" />
 ${hasCarousel ? '    <link rel="stylesheet" href="../css/blog-carousel.css" />' : ''}
     <link rel="stylesheet" href="../css/author-sidebar.css" />
     <style>
-      .font-brand-display { font-family: Syne, system-ui, sans-serif; }
-      .font-brand-body { font-family: 'DM Sans', system-ui, sans-serif; }
+      .font-brand-display { font-family: 'Space Grotesk', system-ui, sans-serif; }
+      .font-brand-body { font-family: 'Inter', system-ui, sans-serif; }
       .font-brand-mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
 ${KEY_TERM_CSS}
     </style>

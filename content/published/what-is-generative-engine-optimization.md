@@ -77,7 +77,7 @@ Imported from live blog HTML for in-studio editing. Review formatting before re-
 ## Site styling guidelines
 - Preferred template: blog/post-template-02.html
 - Output path: blog/{slug}.html
-- Design tokens: cream #FAF9F6, coral #FF6B4A, sky #00B4D8, ink #1A202C; fonts Syne (display) + DM Sans (body) + JetBrains Mono (labels/code)
+- Design tokens: cream #FAF9F6, coral #FF6B4A, sky #00B4D8, ink #1A202C; fonts Space Grotesk (display) + Inter (body) + JetBrains Mono (labels/code)
 
 ### Required page chrome
 - Shared header/nav matching existing Tailwind blog posts

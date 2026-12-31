@@ -62,7 +62,7 @@ export function CardDescription({
 }: HTMLAttributes<HTMLParagraphElement>) {
   return (
     <p
-      className={['text-sm leading-relaxed text-abby-muted', className]
+      className={['text-sm leading-relaxed text-[#334155]', className]
         .filter(Boolean)
         .join(' ')}
       {...props}

@@ -65,7 +65,7 @@
 
 .blog-carousel__title {
   margin: 0 0 0.45rem;
-  font-family: Syne, system-ui, sans-serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 1.25rem;
   font-weight: 700;
   line-height: 1.25;
@@ -116,7 +116,7 @@
   border: 1px solid rgba(0, 180, 216, 0.4);
   background: #fff;
   color: #00566b;
-  font-family: "DM Sans", system-ui, sans-serif;
+  font-family: "Inter", system-ui, sans-serif;
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;

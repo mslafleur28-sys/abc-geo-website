@@ -95,7 +95,7 @@ export default function HomePage() {
 
       <div className="relative mx-auto grid min-h-[100svh] max-w-6xl grid-cols-1 items-end gap-6 px-5 pb-28 pt-10 md:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] md:items-center md:gap-4 md:px-8 md:pb-12 lg:gap-8">
         <div className="relative z-10 order-2 flex flex-col justify-end md:order-1 md:min-h-[min(78vh,720px)] md:justify-center">
-          <p className="animate-abby-fade-up font-display text-[clamp(2.75rem,8vw,4.75rem)] font-extrabold leading-[0.92] tracking-[-0.04em] text-abby-ink">
+          <p className="animate-abby-fade-up font-display text-[clamp(2.75rem,8vw,4.75rem)] font-bold leading-[0.92] tracking-[-0.04em] text-abby-ink">
             abcGEO
           </p>
           <p className="mt-3 max-w-md animate-abby-fade-up text-[1.05rem] leading-snug text-abby-muted [animation-delay:80ms] fill-mode-both">
