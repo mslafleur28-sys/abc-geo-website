@@ -26,7 +26,7 @@ interface ProcessCitationsResult {
  * Loops Perplexity `citations`, flags URLs on the registered target
  * domain as valid GEO citations, and upserts them into SQLite via Prisma.
  */
-export async function processPerplexityCitations(
+async function processPerplexityCitations(
   response: PerplexityApiResponse,
   keyword: string,
   targetDomain: string,
