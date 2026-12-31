@@ -1867,28 +1867,67 @@ img {
   margin: 0;
 }
 
-.research-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.25rem;
-  margin-top: 2.5rem;
+.research .container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  box-sizing: border-box;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 640px) {
+  .research .container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .research .container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.research-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+  min-width: 0;
+  width: 100%;
+}
+
+.research-grid > * {
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
   .research-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .research-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
 .research-card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  height: 100%;
   background: rgba(255, 255, 255, 0.72);
   backdrop-filter: blur(16px) saturate(140%);
   -webkit-backdrop-filter: blur(16px) saturate(140%);
   border: 1px solid rgba(255, 255, 255, 0.9);
   border-radius: 1.15rem;
-  padding: 1.6rem;
+  padding: 1.25rem;
   box-shadow: 0 12px 34px rgba(45, 55, 72, 0.08);
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
@@ -1919,7 +1958,7 @@ img {
 }
 
 .research-card .concept {
-  margin: 0 0 1.25rem;
+  margin: 0 0 1rem;
   font-family: var(--font-body);
   color: #334155;
   font-size: 0.92rem;
@@ -1955,11 +1994,13 @@ img {
   margin: 0;
   padding: 0;
   display: grid;
-  gap: 1.1rem;
+  gap: 1rem;
+  min-width: 0;
 }
 
 .stat {
-  padding-left: 0.9rem;
+  min-width: 0;
+  padding-left: 1rem;
   border-left: 3px solid rgba(0, 180, 216, 0.35);
 }
 
@@ -1988,16 +2029,26 @@ img {
   margin-top: 0.1rem;
 }
 
+.stat-title,
+.stat p,
+.stat-source {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
 .stat p {
-  margin: 0.3rem 0 0.35rem;
+  margin: 0.25rem 0 0.3rem;
   font-family: var(--font-body);
   font-size: 0.9rem;
+  line-height: 1.4;
   color: #334155;
 }
 
 .stat-source {
+  display: block;
   font-family: var(--font-mono);
   font-size: 0.7rem;
+  line-height: 1.2;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--sky-ink);
