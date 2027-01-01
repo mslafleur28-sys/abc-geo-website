@@ -27,7 +27,7 @@
   <link rel="canonical" href="https://abcgeo.dev/framework.html" />
   <title>The A + B = GEO Framework — abcGEO</title>
   <meta name="description" content="abcGEO’s A + B = GEO framework for Generative Engine Optimization—with a Daikin HVAC case study showing how entity clarity and transitive verbs earn AI citations." />
-  <meta name="theme-color" content="#FF6B4A" />
+  <meta name="theme-color" content="#121214" />
   <meta property="og:title" content="The A + B = GEO Framework — abcGEO" />
   <meta property="og:description" content="abcGEO’s A + B = GEO framework—plus the Daikin HVAC case study showing how a $33B brand restructured content for ChatGPT and Perplexity citation." />
   <meta property="og:site_name" content="abcGEO" />
@@ -37,23 +37,23 @@
       theme: {
         extend: {
                               colors: {
-            'primary-electric': '#FF6B4A',
-            'secondary-slate': '#64748B',
-            'trust-blue': '#00B4D8',
-            'deep-slate': '#2D3748',
-            'ai-cyan': '#00B4D8',
-            'space-navy': '#1A202C',
-            'success-green': '#00C9A7',
-            'warning-amber': '#FF8C00',
+            'primary-electric': '#6366F1',
+            'secondary-slate': '#CBD5E1',
+            'trust-blue': '#6366F1',
+            'deep-slate': '#1E1E24',
+            'ai-cyan': '#6366F1',
+            'space-navy': '#121214',
+            'success-green': '#10B981',
+            'warning-amber': '#10B981',
             'error-crimson': '#EF4444',
-            'charcoal-body': '#1A202C',
-            'text-muted': '#64748B',
-            'bg-clean-white': '#FFFFFF',
-            'bg-soft-gray': '#FAF9F6',
-            'bg-grid-gray': '#F4F7F6',
-            slatebg: '#FAF9F6',
-            skyacc: '#00B4D8',
-            orangeacc: '#FF6B4A',
+            'charcoal-body': '#FFFFFF',
+            'text-muted': '#CBD5E1',
+            'bg-clean-white': '#1E1E24',
+            'bg-soft-gray': '#121214',
+            'bg-grid-gray': '#18181B',
+            slatebg: '#121214',
+            skyacc: '#6366F1',
+            orangeacc: '#6366F1',
           },
           fontFamily: {
             display: ['Space Grotesk', 'sans-serif'],
@@ -93,121 +93,144 @@
   }
   </script>
 </head>
-<body>
+<body class="theme-deep">
   <header class="site-header">
     <div class="nav-inner">
       <a href="index.html" class="logo" aria-label="abcGEO home">
         <img class="logo-img" src="assets/logo-lockup.png" alt="" width="983" height="152" decoding="async" />
       </a>
-      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav">Menu</button>
-      <ul class="nav-links" id="primary-nav" data-nav-links>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="framework.html" class="active">Formula</a></li>
-        <li><a href="tools.html">Tools</a></li>
-        <li><a href="templates.html">Templates</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="link-building.html">Collaborate</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li class="mobile-cta"><a class="btn btn-primary" href="tools.html">Browse Tools</a></li>
-      </ul>
-      <a class="btn btn-primary nav-cta" href="tools.html">Browse Tools</a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span data-nav-toggle-label>Menu</span>
+      </button>
+      <nav class="nav-links" id="primary-nav" data-nav-links aria-label="Primary">
+        <a class="nav-home" href="index.html">Home</a>
+        <div class="nav-group" data-nav-group>
+          <button class="nav-group__trigger" type="button" aria-expanded="false" aria-haspopup="true">Framework</button>
+          <ul class="nav-group__menu">
+            <li><a href="framework.html">A + B = GEO</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="blog/the-a-plus-b-geo-framework.html">Framework deep dive</a></li>
+          </ul>
+        </div>
+        <div class="nav-group" data-nav-group>
+          <button class="nav-group__trigger" type="button" aria-expanded="false" aria-haspopup="true">Tools</button>
+          <ul class="nav-group__menu">
+            <li><a href="tools.html">Tools hub</a></li>
+            <li><a href="templates.html">Templates</a></li>
+            <li><a href="tools/instastack.html">INSTASTACK</a></li>
+            <li><a href="tools/citationscape.html">Citationscape</a></li>
+          </ul>
+        </div>
+        <div class="nav-group" data-nav-group>
+          <button class="nav-group__trigger" type="button" aria-expanded="false" aria-haspopup="true">Services</button>
+          <ul class="nav-group__menu">
+            <li><a href="link-building.html">Link building</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="nav-group" data-nav-group>
+          <button class="nav-group__trigger" type="button" aria-expanded="false" aria-haspopup="true">Case Studies</button>
+          <ul class="nav-group__menu">
+            <li><a href="blog/daikin-a-plus-b-geo-case-study.html">Daikin A + B = GEO</a></li>
+            <li><a href="framework.html#daikin-case-study">Daikin on the framework page</a></li>
+            <li><a href="blog/ai-search-citation-audit-2026.html">2026 citation audit</a></li>
+          </ul>
+        </div>
+      </nav>
     </div>
   </header>
 
+  <nav class="framework-jump" aria-label="Framework sections">
+    <div class="framework-jump__inner">
+      <a href="#equation">Equation</a>
+      <a href="#steps">Steps</a>
+      <a href="#traditional-vs-geo">Traditional vs. GEO</a>
+      <a href="#ai-crawlers">AI Crawlers</a>
+    </div>
+  </nav>
+
   <main>
     <section class="page-hero">
-      <div class="container page-hero__layout">
+      <div class="container">
         <div class="page-hero__copy">
           <p class="section-label">abcGEO · Theory</p>
           <h1>The A + B = GEO Framework</h1>
           <p class="section-lead">Discover how Generative Engine Optimization is stealing the digital marketing spotlight. Learn the A + B = GEO formula idea, see how it applies directly to advanced GEO techniques, and explore how a multi-billion-dollar company leveraged this exact strategy to achieve massive success.</p>
         </div>
-        <figure class="page-hero__visual hero-graph" aria-labelledby="framework-hero-caption">
+      </div>
+    </section>
+
+    <section class="framework-equation" id="equation">
+      <div class="container">
+        <figure class="hero-graph" aria-labelledby="framework-hero-caption">
           <div class="hero-graph__inner">
             <svg class="hero-graph__svg" viewBox="0 0 560 180" role="img" aria-label="Equation graph: Entity plus Verb equals GEO Output flowing into AI Answer">
               <defs>
                 <linearGradient id="fw-hero-line" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#FF6B4A" />
-                  <stop offset="50%" stop-color="#00B4D8" />
-                  <stop offset="100%" stop-color="#00C9A7" />
+                  <stop offset="0%" stop-color="#6366F1" />
+                  <stop offset="100%" stop-color="#10B981" />
                 </linearGradient>
               </defs>
               <line class="cg-flow" x1="90" y1="90" x2="170" y2="90" stroke="url(#fw-hero-line)" stroke-width="1.75" />
               <line class="cg-flow" x1="230" y1="90" x2="310" y2="90" stroke="url(#fw-hero-line)" stroke-width="1.75" style="animation-delay:0.5s" />
-              <line class="cg-flow" x1="370" y1="90" x2="460" y2="90" stroke="#FF8C00" stroke-width="1.75" style="animation-delay:1s" />
+              <line class="cg-flow" x1="370" y1="90" x2="460" y2="90" stroke="#10B981" stroke-width="1.75" style="animation-delay:1s" />
 
-              <circle class="cg-pulse" cx="70" cy="90" r="28" fill="#FF6B4A" opacity="0.18" />
-              <circle cx="70" cy="90" r="22" fill="#0F172A" stroke="#FF6B4A" stroke-width="2.5" />
-              <text x="70" y="86" text-anchor="middle" fill="#F8FAFC" font-family="'Space Grotesk', sans-serif" font-size="12" font-weight="700">A</text>
-              <text x="70" y="100" text-anchor="middle" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="8">Entity</text>
+              <circle class="cg-pulse" cx="70" cy="90" r="28" fill="#6366F1" opacity="0.18" />
+              <circle cx="70" cy="90" r="22" fill="#121214" stroke="#6366F1" stroke-width="2.5" />
+              <text x="70" y="86" text-anchor="middle" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700">A</text>
+              <text x="70" y="102" text-anchor="middle" fill="#CBD5E1" font-family="'Inter', sans-serif" font-size="11">Entity</text>
 
-              <text x="145" y="95" text-anchor="middle" fill="#00B4D8" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700">+</text>
+              <text x="145" y="95" text-anchor="middle" fill="#6366F1" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700">+</text>
 
-              <circle cx="200" cy="90" r="22" fill="#0F172A" stroke="#00B4D8" stroke-width="2.5" />
-              <text x="200" y="86" text-anchor="middle" fill="#F8FAFC" font-family="'Space Grotesk', sans-serif" font-size="12" font-weight="700">B</text>
-              <text x="200" y="100" text-anchor="middle" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="8">Verb</text>
+              <circle cx="200" cy="90" r="22" fill="#121214" stroke="#6366F1" stroke-width="2.5" />
+              <text x="200" y="86" text-anchor="middle" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700">B</text>
+              <text x="200" y="102" text-anchor="middle" fill="#CBD5E1" font-family="'Inter', sans-serif" font-size="11">Verb</text>
 
-              <text x="270" y="95" text-anchor="middle" fill="#00C9A7" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700">=</text>
+              <text x="270" y="95" text-anchor="middle" fill="#10B981" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700">=</text>
 
-              <circle class="cg-pulse cg-pulse--delay" cx="340" cy="90" r="26" fill="#00C9A7" opacity="0.18" />
-              <circle cx="340" cy="90" r="22" fill="#0F172A" stroke="#00C9A7" stroke-width="2.5" />
-              <text x="340" y="86" text-anchor="middle" fill="#F8FAFC" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700">GEO</text>
-              <text x="340" y="100" text-anchor="middle" fill="#94A3B8" font-family="'Inter', sans-serif" font-size="8">Output</text>
+              <circle class="cg-pulse cg-pulse--delay" cx="340" cy="90" r="26" fill="#10B981" opacity="0.18" />
+              <circle cx="340" cy="90" r="22" fill="#121214" stroke="#10B981" stroke-width="2.5" />
+              <text x="340" y="86" text-anchor="middle" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="700">GEO</text>
+              <text x="340" y="102" text-anchor="middle" fill="#CBD5E1" font-family="'Inter', sans-serif" font-size="11">Output</text>
 
-              <circle cx="490" cy="90" r="20" fill="#0F172A" stroke="#FF8C00" stroke-width="2.5" />
-              <text x="490" y="86" text-anchor="middle" fill="#F8FAFC" font-family="'Space Grotesk', sans-serif" font-size="9" font-weight="700">AI</text>
-              <text x="490" y="99" text-anchor="middle" fill="#F8FAFC" font-family="'Space Grotesk', sans-serif" font-size="9" font-weight="700">Answer</text>
+              <circle cx="490" cy="90" r="26" fill="#121214" stroke="#10B981" stroke-width="2.5" />
+              <text x="490" y="86" text-anchor="middle" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="10" font-weight="700">AI</text>
+              <text x="490" y="100" text-anchor="middle" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="10" font-weight="700">Answer</text>
             </svg>
             <figcaption id="framework-hero-caption" class="hero-graph__caption">
               <strong>Equation graph:</strong> Entity (A) plus transitive Verb (B) yields GEO Output that answer engines extract into AI Answers.
             </figcaption>
           </div>
         </figure>
+
+        <div class="eq-tabs" data-eq-tabs>
+          <div class="eq-tabs__list" role="tablist" aria-label="A + B = GEO definitions">
+            <button class="eq-tabs__tab" type="button" role="tab" id="tab-entity" aria-controls="panel-entity" aria-selected="true">A: Entity</button>
+            <button class="eq-tabs__tab" type="button" role="tab" id="tab-verb" aria-controls="panel-verb" aria-selected="false" tabindex="-1">B: Transitive Verb</button>
+            <button class="eq-tabs__tab" type="button" role="tab" id="tab-geo" aria-controls="panel-geo" aria-selected="false" tabindex="-1">GEO: Citation Output</button>
+          </div>
+          <div class="eq-tabs__panel" role="tabpanel" id="panel-entity" aria-labelledby="tab-entity">
+            <h3>A: Entity</h3>
+            <p>Stable brand, tool, or subject nodes that knowledge graphs can resolve. Name the subject once, consistently, so crawlers bind the page to a single entity.</p>
+            <p class="eq-tabs__example"><strong>Example:</strong> INSTASTACK and abcGEO are named entities a knowledge graph can resolve without synonym fog.</p>
+          </div>
+          <div class="eq-tabs__panel" role="tabpanel" id="panel-verb" aria-labelledby="tab-verb">
+            <h3>B: Transitive Verb</h3>
+            <p>Explicit actions bound to the entity. Prefer verbs that take a concrete object so answer engines can extract what the subject does.</p>
+            <p class="eq-tabs__example"><strong>Example:</strong> INSTASTACK Generates standardized stack configs. Generates is the transitive verb.</p>
+          </div>
+          <div class="eq-tabs__panel" role="tabpanel" id="panel-geo" aria-labelledby="tab-geo">
+            <h3>GEO: Citation Output</h3>
+            <p>Machine-readable spans answer engines extract and attribute. The GEO output is the cite-worthy result of pairing entity with verb.</p>
+            <p class="eq-tabs__example"><strong>GEO Output:</strong> “INSTASTACK Generates standardized stack configs for AI citation and developer reuse.”</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section" style="padding-top: 0;">
+    <section class="section framework-steps" id="steps">
       <div class="container">
-        <div class="metric-strip reveal">
-          <article class="metric-badge">
-            <p class="metric-badge__value"><span>A</span></p>
-            <h3 class="metric-badge__label">Entity</h3>
-            <p class="metric-badge__sub">Stable brand, tool, or subject nodes that knowledge graphs can resolve.</p>
-          </article>
-          <article class="metric-badge">
-            <p class="metric-badge__value"><span>B</span></p>
-            <h3 class="metric-badge__label">Transitive verb</h3>
-            <p class="metric-badge__sub">Explicit actions—Generates, Structures, Configures—bound to the entity.</p>
-          </article>
-          <article class="metric-badge">
-            <p class="metric-badge__value"><span>GEO</span></p>
-            <h3 class="metric-badge__label">Citation output</h3>
-            <p class="metric-badge__sub">Machine-readable spans answer engines extract and attribute.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container prose">
-        <div class="equation-block reveal">
-          <div class="eq-part">
-            <div class="k">A · Entity</div>
-            <div class="v">Subject / Brand / Tool</div>
-            <p style="margin: 0.5rem 0 0; color: var(--muted); font-size: 0.9rem;">e.g. INSTASTACK, abcGEO</p>
-          </div>
-          <div class="eq-part">
-            <div class="k">B · Transitive Verb</div>
-            <div class="v">Action / Function</div>
-            <p style="margin: 0.5rem 0 0; color: var(--muted); font-size: 0.9rem;">e.g. Generates, Configures</p>
-          </div>
-          <div class="eq-part accent">
-            <div class="k">Result · GEO Output</div>
-            <div class="v">AI-cited snippet</div>
-            <p style="margin: 0.5rem 0 0; color: var(--muted); font-size: 0.9rem;">Machine-readable authority</p>
-          </div>
-        </div>
-
         <figure class="visual-band reveal" aria-labelledby="framework-process-caption">
           <div class="process-flow" role="list">
             <article class="process-card" role="listitem">
@@ -236,18 +259,22 @@
             Framework application flow: declare the entity, bind a transitive verb, then ship citation-ready proof for RAG systems.
           </figcaption>
         </figure>
+      </div>
+    </section>
 
-        <h2>Why GEO is overtaking traditional SEO</h2>
+    <section class="section" style="padding-top: 0;">
+      <div class="container prose">
+        <h2 id="traditional-vs-geo">Why GEO is overtaking traditional SEO</h2>
         <div class="answer-box">
-          <div class="label">Answer-first</div>
+          <div class="label">ANSWER-FIRST</div>
           <p>Search is shifting from ten blue links to synthesized answers. GEO optimizes for extraction and citation inside ChatGPT, Perplexity, Gemini, and peers—not just ranking pages.</p>
         </div>
         <p>Classic SEO rewarded keywords, backlinks, and click-through. Generative engines reward clarity of entity, explicit action, and structured proof. When an answer model needs a source, it prefers pages that declare <em>what</em> something is and <em>what it does</em> in unambiguous, parseable form.</p>
         <p>abcGEO treats that shift as a product opportunity: publish GEO editorial that models the pattern, and ship tools whose primary action is already formatted for citation.</p>
 
-        <h2>How AI crawlers parse structured entities</h2>
+        <h2 id="ai-crawlers">How AI crawlers parse structured entities</h2>
         <div class="answer-box">
-          <div class="label">Answer-first</div>
+          <div class="label">ANSWER-FIRST</div>
           <p>AI crawlers bind pages to entities, attach transitive actions, and lift short authoritative spans—especially when schema and A + B tags reinforce the same story.</p>
         </div>
 
@@ -256,28 +283,28 @@
             <svg class="hero-graph__svg" viewBox="0 0 720 200" role="img" aria-label="How crawlers resolve Brand Entity via Schema.org and Verified Sources into an AI Answer">
               <defs>
                 <linearGradient id="fw-line" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#FF6B4A" />
-                  <stop offset="100%" stop-color="#00B4D8" />
+                  <stop offset="0%" stop-color="#6366F1" />
+                  <stop offset="100%" stop-color="#10B981" />
                 </linearGradient>
               </defs>
               <line class="cg-flow" x1="140" y1="100" x2="300" y2="55" stroke="url(#fw-line)" stroke-width="1.5" />
-              <line class="cg-flow" x1="140" y1="100" x2="300" y2="145" stroke="#00C9A7" stroke-width="1.5" opacity="0.85" />
-              <line class="cg-flow" x1="360" y1="55" x2="560" y2="100" stroke="#00B4D8" stroke-width="1.5" opacity="0.85" />
-              <line class="cg-flow" x1="360" y1="145" x2="560" y2="100" stroke="#FF8C00" stroke-width="1.5" opacity="0.85" />
+              <line class="cg-flow" x1="140" y1="100" x2="300" y2="145" stroke="#10B981" stroke-width="1.5" opacity="0.85" />
+              <line class="cg-flow" x1="360" y1="55" x2="560" y2="100" stroke="#6366F1" stroke-width="1.5" opacity="0.85" />
+              <line class="cg-flow" x1="360" y1="145" x2="560" y2="100" stroke="#10B981" stroke-width="1.5" opacity="0.85" />
 
-              <circle cx="120" cy="100" r="32" fill="#0F172A" stroke="#FF6B4A" stroke-width="2.5" />
-              <text x="120" y="97" text-anchor="middle" fill="#F8FAFC" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700">Brand</text>
-              <text x="120" y="111" text-anchor="middle" fill="#F8FAFC" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700">Entity</text>
+              <circle cx="120" cy="100" r="32" fill="#121214" stroke="#6366F1" stroke-width="2.5" />
+              <text x="120" y="97" text-anchor="middle" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700">Brand</text>
+              <text x="120" y="111" text-anchor="middle" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700">Entity</text>
 
-              <circle cx="340" cy="55" r="22" fill="#0F172A" stroke="#00B4D8" stroke-width="2" />
-              <text x="340" y="59" text-anchor="middle" fill="#F8FAFC" font-family="'Space Grotesk', sans-serif" font-size="10" font-weight="700">Schema.org</text>
+              <circle cx="340" cy="55" r="22" fill="#121214" stroke="#6366F1" stroke-width="2" />
+              <text x="340" y="59" text-anchor="middle" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="10" font-weight="700">Schema.org</text>
 
-              <circle cx="340" cy="145" r="22" fill="#0F172A" stroke="#00C9A7" stroke-width="2" />
-              <text x="340" y="142" text-anchor="middle" fill="#F8FAFC" font-family="'Space Grotesk', sans-serif" font-size="9" font-weight="700">Verified</text>
-              <text x="340" y="153" text-anchor="middle" fill="#F8FAFC" font-family="'Space Grotesk', sans-serif" font-size="9" font-weight="700">Sources</text>
+              <circle cx="340" cy="145" r="22" fill="#121214" stroke="#10B981" stroke-width="2" />
+              <text x="340" y="142" text-anchor="middle" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="9" font-weight="700">Verified</text>
+              <text x="340" y="153" text-anchor="middle" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="9" font-weight="700">Sources</text>
 
-              <circle cx="580" cy="100" r="28" fill="#0F172A" stroke="#FF8C00" stroke-width="2.5" />
-              <text x="580" y="104" text-anchor="middle" fill="#F8FAFC" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700">AI Answer</text>
+              <circle cx="580" cy="100" r="28" fill="#121214" stroke="#10B981" stroke-width="2.5" />
+              <text x="580" y="104" text-anchor="middle" fill="#FFFFFF" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700">AI Answer</text>
             </svg>
             <figcaption id="crawler-graph-caption" class="hero-graph__caption">
               Crawler resolution path: Brand Entity → Schema.org + Verified Sources → grounded AI Answer citation.
@@ -296,7 +323,7 @@
 
         <h2>Applying A + B = GEO to content</h2>
         <div class="answer-box">
-          <div class="label">Answer-first</div>
+          <div class="label">ANSWER-FIRST</div>
           <p>Lead every section with a citable answer that names the entity, states the verb, and delivers the GEO output in one or two sentences.</p>
         </div>
         <p>Editorial rules abcGEO uses across the blog stream:</p>
@@ -309,7 +336,7 @@
 
         <h2 id="daikin-case-study">Case study: How Daikin executed A + B = GEO</h2>
         <div class="answer-box">
-          <div class="label">Answer-first</div>
+          <div class="label">ANSWER-FIRST</div>
           <p>Daikin Industries—the world’s largest HVAC manufacturer—restructured its digital footprint with entity infrastructure (A) and modular, action-tied content (B) so ChatGPT and Perplexity could cite the brand on category queries.</p>
         </div>
         <p>If a $33 billion global giant with 15% of the worldwide HVAC market must re-engineer its content for AI search engines, what does that mean for your brand?</p>
@@ -449,7 +476,7 @@
 
         <h3>The result — cite-worthy GEO content</h3>
         <div class="answer-box">
-          <div class="label">Answer-first</div>
+          <div class="label">ANSWER-FIRST</div>
           <p>Because Daikin paired Entity (A) cleanly with transitive Verb Action (B), AI engines scraped modular topics and shifted the brand from “known but invisible” to a frequently cited reference in ChatGPT and Perplexity consumer answers.</p>
         </div>
         <p>The direct object of the transitive verb is the payload the AI wants to deliver. To be citation-worthy, that result must be factual, specific, and ideally quantifiable. Audit marketing fluff that breaks the formula—for example, “Innovation is at the heart of our manufacturing process” cannot be extracted as a concrete fact. Rewrite to satisfy A + B = GEO:</p>
@@ -460,7 +487,7 @@
 
         <h2>Applying A + B = GEO to web tools</h2>
         <div class="answer-box">
-          <div class="label">Answer-first</div>
+          <div class="label">ANSWER-FIRST</div>
           <p>Wrap the tool header and generator in schema plus entity tags so crawlers resolve a single primary action—exactly how INSTASTACK is integrated on abcGEO.</p>
         </div>
         <p>For developer utilities:</p>
@@ -476,7 +503,7 @@
 
         <h2>The abcGEO operating model</h2>
         <div class="answer-box">
-          <div class="label">Answer-first</div>
+          <div class="label">ANSWER-FIRST</div>
           <p>abcGEO pairs authoritative GEO editorial with interactive tools so traffic, utility, and citation signals reinforce each other.</p>
         </div>
         <p>Publishing alone is slow. Tools alone lack narrative. Together—under one brand and one equation—they create a flywheel: articles teach the framework, tools demonstrate it, and both surfaces speak the same entity language that answer engines prefer.</p>
@@ -509,7 +536,7 @@
       </div>
       <nav class="footer-links" aria-label="Footer">
         <a href="index.html">Home</a>
-        <a href="framework.html">Formula</a>
+        <a href="framework.html">Framework</a>
         <a href="tools.html">Tools</a>
         <a href="templates.html">Templates</a>
         <a href="blog.html">Blog</a>
