@@ -6029,9 +6029,12 @@ img {
 }
 
 #methodology,
-#refraction,
 #audit {
   scroll-margin-top: 5.5rem;
+}
+
+#refraction {
+  scroll-margin-top: 8.25rem;
 }
 
 .audit-grid {
