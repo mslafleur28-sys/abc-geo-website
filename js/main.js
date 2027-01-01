@@ -21,19 +21,147 @@
 
   const toggle = document.querySelector('[data-nav-toggle]');
   const links = document.querySelector('[data-nav-links]');
+  const navGroups = Array.from(document.querySelectorAll('[data-nav-group]'));
+  const desktopNav = window.matchMedia('(min-width: 900px)');
+
+  function setMenuOpen(open) {
+    if (!toggle || !links) return;
+    links.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    const label = toggle.querySelector('[data-nav-toggle-label]');
+    if (label) label.textContent = open ? 'Close' : 'Menu';
+  }
+
+  function closeNavGroups(except) {
+    navGroups.forEach((group) => {
+      if (group === except) return;
+      group.classList.remove('is-open');
+      const trigger = group.querySelector('.nav-group__trigger');
+      if (!trigger) return;
+      trigger.setAttribute('aria-expanded', desktopNav.matches ? 'false' : 'true');
+    });
+  }
+
+  function markActiveNav() {
+    const path = window.location.pathname.replace(/\/+$/, '') || '/';
+    const file = path.split('/').pop() || 'index.html';
+    document.querySelectorAll('.nav-links a, .nav-home').forEach((anchor) => {
+      const href = anchor.getAttribute('href') || '';
+      const target = href.split('#')[0].split('/').pop();
+      const isHome = (file === '' || file === 'index.html' || path === '/') && (target === 'index.html' || href.endsWith('/'));
+      const match = target && (file === target || (file === 'framework.html' && target === 'framework.html'));
+      anchor.classList.toggle('active', Boolean(match || isHome && anchor.classList.contains('nav-home')));
+    });
+    navGroups.forEach((group) => {
+      const active = Boolean(group.querySelector('a.active'));
+      group.classList.toggle('is-active', active);
+    });
+  }
 
   if (toggle && links) {
     toggle.addEventListener('click', () => {
-      const open = links.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      setMenuOpen(!links.classList.contains('open'));
     });
 
     links.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => {
-        links.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
+      link.addEventListener('click', () => setMenuOpen(false));
+    });
+  }
+
+  navGroups.forEach((group) => {
+    const trigger = group.querySelector('.nav-group__trigger');
+    trigger?.addEventListener('click', () => {
+      if (!desktopNav.matches) return;
+      const open = !group.classList.contains('is-open');
+      closeNavGroups(group);
+      group.classList.toggle('is-open', open);
+      trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  document.addEventListener('click', (event) => {
+    if (!(event.target instanceof Element)) return;
+    if (!event.target.closest('[data-nav-group]')) closeNavGroups();
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    closeNavGroups();
+    setMenuOpen(false);
+  });
+
+  markActiveNav();
+
+  const syncMobileGroupState = () => {
+    navGroups.forEach((group) => {
+      const trigger = group.querySelector('.nav-group__trigger');
+      if (!trigger) return;
+      if (desktopNav.matches) {
+        trigger.setAttribute('aria-expanded', group.classList.contains('is-open') ? 'true' : 'false');
+      } else {
+        trigger.setAttribute('aria-expanded', 'true');
+      }
+    });
+  };
+  syncMobileGroupState();
+  desktopNav.addEventListener('change', syncMobileGroupState);
+
+  const eqTabs = document.querySelector('[data-eq-tabs]');
+  if (eqTabs) {
+    const tabs = Array.from(eqTabs.querySelectorAll('[role="tab"]'));
+    const panels = Array.from(eqTabs.querySelectorAll('[role="tabpanel"]'));
+    eqTabs.classList.add('is-enhanced');
+
+    const activate = (nextTab) => {
+      tabs.forEach((tab) => {
+        const selected = tab === nextTab;
+        tab.setAttribute('aria-selected', selected ? 'true' : 'false');
+        tab.tabIndex = selected ? 0 : -1;
+      });
+      panels.forEach((panel) => {
+        const selected = panel.id === nextTab.getAttribute('aria-controls');
+        panel.hidden = !selected;
+      });
+    };
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => activate(tab));
+      tab.addEventListener('keydown', (event) => {
+        if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft' && event.key !== 'Home' && event.key !== 'End') return;
+        event.preventDefault();
+        let nextIndex = index;
+        if (event.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+        if (event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+        if (event.key === 'Home') nextIndex = 0;
+        if (event.key === 'End') nextIndex = tabs.length - 1;
+        tabs[nextIndex].focus();
+        activate(tabs[nextIndex]);
       });
     });
+
+    const initial = tabs.find((tab) => tab.getAttribute('aria-selected') === 'true') || tabs[0];
+    if (initial) activate(initial);
+  }
+
+  const jumpLinks = Array.from(document.querySelectorAll('.framework-jump a'));
+  if (jumpLinks.length) {
+    const sections = jumpLinks
+      .map((link) => document.querySelector(link.getAttribute('href') || ''))
+      .filter(Boolean);
+
+    const syncJump = () => {
+      const offset = 140;
+      let current = sections[0];
+      sections.forEach((section) => {
+        if (section.getBoundingClientRect().top - offset <= 0) current = section;
+      });
+      jumpLinks.forEach((link) => {
+        link.classList.toggle('is-active', current && link.getAttribute('href') === `#${current.id}`);
+      });
+    };
+
+    window.addEventListener('scroll', syncJump, { passive: true });
+    syncJump();
   }
 
   function studioUrl() {

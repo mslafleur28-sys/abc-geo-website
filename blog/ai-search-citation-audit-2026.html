@@ -35,6 +35,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
     <!-- Self-hosted article styles (CMP blocks the Tailwind Play CDN) -->
     <link rel="stylesheet" href="../css/published-article.css" />
+    <link rel="stylesheet" href="../css/site-nav.css" />
     <link rel="stylesheet" href="../css/author-sidebar.css" />
     <style>
       .font-brand-display { font-family: 'Space Grotesk', system-ui, sans-serif; }
@@ -145,25 +146,52 @@
         <div data-reading-progress class="h-full bg-gradient-to-r from-sky-400 via-orange-500 to-emerald-400 w-0"></div>
     </div>
 
-    <header class="border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md sticky top-0 z-40">
-        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-            <a href="../index.html" class="logo inline-flex items-center" aria-label="abcGEO home">
-                <img class="logo-img h-10 sm:h-11 w-auto max-w-[min(280px,70vw)] object-contain rounded-md bg-white/55 backdrop-blur-sm px-2 py-1" src="../assets/logo-lockup.png" alt="" width="983" height="152" decoding="async" />
-            </a>
-            <nav class="hidden md:flex space-x-6 text-sm font-medium text-slate-300">
-                <a href="../index.html" class="hover:text-sky-700 transition">Home</a>
-                <a href="../framework.html" class="hover:text-sky-700 transition">Formula</a>
-                <a href="../tools.html" class="hover:text-sky-700 transition">Tools</a>
-                <a href="../templates.html" class="hover:text-sky-700 transition">Templates</a>
-                <a href="../blog.html" class="text-sky-700">Blog</a>
-                <a href="../link-building.html" class="hover:text-sky-700 transition">Collaborate</a>
-                <a href="../contact.html" class="hover:text-sky-700 transition">Contact</a>
-            </nav>
-            <a href="../tools.html" class="bg-orange-500 hover:bg-orange-600 text-white px-4 py-2 rounded-lg text-sm font-semibold transition shadow-lg shadow-orange-500/20">
-                Browse Tools
-            </a>
+    <header class="site-header">
+    <div class="nav-inner">
+      <a href="../index.html" class="logo" aria-label="abcGEO home">
+        <img class="logo-img" src="../assets/logo-lockup.png" alt="" width="983" height="152" decoding="async" />
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span data-nav-toggle-label>Menu</span>
+      </button>
+      <nav class="nav-links" id="primary-nav" data-nav-links aria-label="Primary">
+        <a class="nav-home" href="../index.html">Home</a>
+        <div class="nav-group" data-nav-group>
+          <button class="nav-group__trigger" type="button" aria-expanded="false" aria-haspopup="true">Framework</button>
+          <ul class="nav-group__menu">
+            <li><a href="../framework.html">A + B = GEO</a></li>
+            <li><a href="../blog.html">Blog</a></li>
+            <li><a href="../blog/the-a-plus-b-geo-framework.html">Framework deep dive</a></li>
+          </ul>
         </div>
-    </header>
+        <div class="nav-group" data-nav-group>
+          <button class="nav-group__trigger" type="button" aria-expanded="false" aria-haspopup="true">Tools</button>
+          <ul class="nav-group__menu">
+            <li><a href="../tools.html">Tools hub</a></li>
+            <li><a href="../templates.html">Templates</a></li>
+            <li><a href="../tools/instastack.html">INSTASTACK</a></li>
+            <li><a href="../tools/citationscape.html">Citationscape</a></li>
+          </ul>
+        </div>
+        <div class="nav-group" data-nav-group>
+          <button class="nav-group__trigger" type="button" aria-expanded="false" aria-haspopup="true">Services</button>
+          <ul class="nav-group__menu">
+            <li><a href="../link-building.html">Link building</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="nav-group" data-nav-group>
+          <button class="nav-group__trigger" type="button" aria-expanded="false" aria-haspopup="true">Case Studies</button>
+          <ul class="nav-group__menu">
+            <li><a href="../blog/daikin-a-plus-b-geo-case-study.html">Daikin A + B = GEO</a></li>
+            <li><a href="../framework.html#daikin-case-study">Daikin on the framework page</a></li>
+            <li><a href="../blog/ai-search-citation-audit-2026.html">2026 citation audit</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
 
     <main class="max-w-6xl mx-auto px-4 py-10 flex-grow">
         <header class="max-w-3xl mx-auto mb-8">
@@ -501,5 +529,6 @@
         onScroll();
       })();
     </script>
+    <script src="../js/main.js"></script>
 </body>
 </html>

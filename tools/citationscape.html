@@ -105,18 +105,45 @@
       <a href="../index.html" class="logo" aria-label="abcGEO home">
         <img class="logo-img" src="../assets/logo-lockup.png" alt="" width="983" height="152" decoding="async" />
       </a>
-      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav">Menu</button>
-      <ul class="nav-links" id="primary-nav" data-nav-links>
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="../framework.html">Formula</a></li>
-        <li><a href="../tools.html" class="active">Tools</a></li>
-        <li><a href="../templates.html">Templates</a></li>
-        <li><a href="../blog.html">Blog</a></li>
-        <li><a href="../link-building.html">Collaborate</a></li>
-        <li><a href="../contact.html">Contact</a></li>
-        <li class="mobile-cta"><a class="btn btn-primary" href="../tools.html">Browse Tools</a></li>
-      </ul>
-      <a class="btn btn-primary nav-cta" href="../tools.html">Browse Tools</a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span data-nav-toggle-label>Menu</span>
+      </button>
+      <nav class="nav-links" id="primary-nav" data-nav-links aria-label="Primary">
+        <a class="nav-home" href="../index.html">Home</a>
+        <div class="nav-group" data-nav-group>
+          <button class="nav-group__trigger" type="button" aria-expanded="false" aria-haspopup="true">Framework</button>
+          <ul class="nav-group__menu">
+            <li><a href="../framework.html">A + B = GEO</a></li>
+            <li><a href="../blog.html">Blog</a></li>
+            <li><a href="../blog/the-a-plus-b-geo-framework.html">Framework deep dive</a></li>
+          </ul>
+        </div>
+        <div class="nav-group" data-nav-group>
+          <button class="nav-group__trigger" type="button" aria-expanded="false" aria-haspopup="true">Tools</button>
+          <ul class="nav-group__menu">
+            <li><a href="../tools.html">Tools hub</a></li>
+            <li><a href="../templates.html">Templates</a></li>
+            <li><a href="../tools/instastack.html">INSTASTACK</a></li>
+            <li><a href="../tools/citationscape.html">Citationscape</a></li>
+          </ul>
+        </div>
+        <div class="nav-group" data-nav-group>
+          <button class="nav-group__trigger" type="button" aria-expanded="false" aria-haspopup="true">Services</button>
+          <ul class="nav-group__menu">
+            <li><a href="../link-building.html">Link building</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="nav-group" data-nav-group>
+          <button class="nav-group__trigger" type="button" aria-expanded="false" aria-haspopup="true">Case Studies</button>
+          <ul class="nav-group__menu">
+            <li><a href="../blog/daikin-a-plus-b-geo-case-study.html">Daikin A + B = GEO</a></li>
+            <li><a href="../framework.html#daikin-case-study">Daikin on the framework page</a></li>
+            <li><a href="../blog/ai-search-citation-audit-2026.html">2026 citation audit</a></li>
+          </ul>
+        </div>
+      </nav>
     </div>
   </header>
 

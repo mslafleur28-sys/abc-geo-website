@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  async rewrites() {
+    return [{ source: '/framework', destination: '/framework.html' }];
+  },
   async headers() {
     return [
       {
