@@ -5917,3 +5917,244 @@ img {
     max-height: none;
   }
 }
+
+/* ——— The Methodology ——— */
+.methodology {
+  background: #121214;
+  color: #CBD5E1;
+}
+
+.methodology .container {
+  max-width: 1120px;
+}
+
+.methodology__eyebrow {
+  margin: 0 0 0.7rem;
+  color: #10B981;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.methodology__title {
+  margin: 0 0 0.7rem;
+  color: #FFFFFF;
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+}
+
+.methodology__subhead {
+  margin: 0 0 1.75rem;
+  max-width: 46rem;
+  color: #CBD5E1;
+  font-size: 1.02rem;
+  line-height: 1.5;
+}
+
+.methodology__tabs {
+  display: none;
+}
+
+.methodology__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.methodology-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100%;
+  padding: 1.25rem 1.2rem 1.15rem;
+  background: #1E1E24;
+  border: 1px solid #2D2D35;
+  border-radius: 12px;
+}
+
+.methodology-card__badge {
+  display: inline-block;
+  margin: 0 0 0.75rem;
+  color: #10B981;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.methodology-card__title {
+  margin: 0 0 0.4rem;
+  color: #FFFFFF;
+  font-size: 1.15rem;
+}
+
+.methodology-card__subtitle {
+  margin: 0 0 0.75rem;
+  color: #94A3B8;
+  font-size: 0.9rem;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.methodology-card__copy {
+  margin: 0 0 1.15rem;
+  color: #CBD5E1;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.methodology-card__cta {
+  display: inline-flex;
+  align-self: flex-start;
+  margin-top: auto;
+  color: #6366F1;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.methodology-card__cta:hover,
+.methodology-card__cta:focus-visible {
+  color: #818CF8;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.methodology-card__cta:focus-visible,
+.methodology__tab:focus-visible {
+  outline: 2px solid #6366F1;
+  outline-offset: 3px;
+}
+
+#methodology,
+#audit {
+  scroll-margin-top: 5.5rem;
+}
+
+#refraction {
+  scroll-margin-top: 8.25rem;
+}
+
+.audit-grid {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1.5rem;
+}
+
+.audit-item {
+  padding: 1rem 1.05rem;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.audit-item h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+}
+
+.audit-item p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+@media (min-width: 720px) {
+  .audit-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .methodology {
+    padding: 0.85rem 0 0.8rem;
+  }
+
+  .methodology__eyebrow {
+    margin-bottom: 0.28rem;
+    font-size: 0.66rem;
+  }
+
+  .methodology__title {
+    margin-bottom: 0.28rem;
+    font-size: 1.12rem;
+    line-height: 1.2;
+  }
+
+  .methodology__subhead {
+    margin-bottom: 0.55rem;
+    font-size: 0.78rem;
+    line-height: 1.32;
+  }
+
+  .methodology.is-tabbed .methodology__tabs {
+    display: flex;
+    gap: 0.25rem;
+    margin: 0 0 0.5rem;
+    padding: 0.18rem;
+    background: #1E1E24;
+    border: 1px solid #2D2D35;
+    border-radius: 12px;
+  }
+
+  .methodology__tab {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0.38rem 0.28rem;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    color: #CBD5E1;
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+  }
+
+  .methodology__tab.is-active {
+    color: #6366F1;
+    box-shadow: inset 0 -2px 0 #6366F1;
+  }
+
+  .methodology.is-tabbed .methodology__grid {
+    display: block;
+  }
+
+  .methodology.is-tabbed .methodology-card {
+    display: none;
+    padding: 0.65rem 0.75rem 0.6rem;
+  }
+
+  .methodology.is-tabbed .methodology-card.is-active {
+    display: flex;
+  }
+
+  .methodology-card__badge {
+    margin-bottom: 0.28rem;
+    font-size: 0.64rem;
+  }
+
+  .methodology-card__title {
+    margin-bottom: 0.18rem;
+    font-size: 0.95rem;
+  }
+
+  .methodology-card__subtitle {
+    margin-bottom: 0.32rem;
+    font-size: 0.74rem;
+    line-height: 1.3;
+  }
+
+  .methodology-card__copy {
+    margin-bottom: 0.45rem;
+    font-size: 0.78rem;
+    line-height: 1.34;
+  }
+
+  .methodology-card__cta {
+    font-size: 0.78rem;
+  }
+}

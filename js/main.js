@@ -469,4 +469,66 @@ metadata:
       }
     });
   }
+
+  // Methodology mobile tabs
+  const methodology = document.querySelector('[data-methodology]');
+  if (methodology) {
+    const tablist = methodology.querySelector('[data-methodology-tabs]');
+    const tabs = Array.from(methodology.querySelectorAll('[data-methodology-tab]'));
+    const panels = Array.from(methodology.querySelectorAll('[data-methodology-panel]'));
+    const mq = window.matchMedia('(max-width: 767px)');
+
+    function activateMethodology(id, focusTab) {
+      tabs.forEach((tab) => {
+        const on = tab.dataset.methodologyTab === id;
+        tab.classList.toggle('is-active', on);
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+        tab.tabIndex = on ? 0 : -1;
+        if (on && focusTab) tab.focus();
+      });
+      panels.forEach((panel) => {
+        const on = panel.dataset.methodologyPanel === id;
+        panel.classList.toggle('is-active', on);
+        if (mq.matches) {
+          panel.hidden = !on;
+        } else {
+          panel.hidden = false;
+        }
+      });
+    }
+
+    function syncMethodology() {
+      const mobile = mq.matches;
+      methodology.classList.toggle('is-tabbed', mobile);
+      if (tablist) tablist.hidden = !mobile;
+      const current =
+        tabs.find((tab) => tab.classList.contains('is-active'))?.dataset.methodologyTab ||
+        'formula';
+      activateMethodology(current, false);
+    }
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => {
+        activateMethodology(tab.dataset.methodologyTab, false);
+      });
+      tab.addEventListener('keydown', (event) => {
+        if (!mq.matches) return;
+        let next = index;
+        if (event.key === 'ArrowRight' || event.key === 'ArrowDown') next = (index + 1) % tabs.length;
+        else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') next = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === 'Home') next = 0;
+        else if (event.key === 'End') next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        activateMethodology(tabs[next].dataset.methodologyTab, true);
+      });
+    });
+
+    if (typeof mq.addEventListener === 'function') {
+      mq.addEventListener('change', syncMethodology);
+    } else if (typeof mq.addListener === 'function') {
+      mq.addListener(syncMethodology);
+    }
+    syncMethodology();
+  }
 })();
