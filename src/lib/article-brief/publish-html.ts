@@ -143,9 +143,9 @@ ${items}
                     </div>`;
   }
   if (block.type === 'answer-first' && block.text) {
-    return `                    <div class="bg-sky-400/10 border-l-4 border-sky-400 rounded-r-xl p-5 my-4">
-                        <div class="text-xs font-bold uppercase tracking-wider text-sky-700 mb-2">Answer-first</div>
-                        <p class="text-slate-200 font-medium leading-relaxed">${inlineHtml(block.text, definitions, usedTerms)}</p>
+    return `                    <div class="answer-first">
+                        <div class="answer-first__label">ANSWER-FIRST</div>
+                        <p>${inlineHtml(block.text, definitions, usedTerms)}</p>
                     </div>`;
   }
   if (block.type === 'at-a-glance' && block.items?.length) {
@@ -153,7 +153,7 @@ ${items}
     const items = block.items
       .map(
         (item) => `                            <li class="flex items-start space-x-2">
-                                <span class="text-orange-500 font-bold">•</span>
+                                <span class="text-sky-300 font-bold">•</span>
                                 <span>${inlineHtml(item, definitions, usedTerms)}</span>
                             </li>`,
       )
@@ -322,7 +322,7 @@ function renderToolBanner(model: ArticlePreviewModel): string {
                             <h3 class="text-xl font-bold text-charcoal-body mt-1">Browse abcGEO tools</h3>
                             <p class="text-slate-400 text-sm mt-1">Pair this article with a live utility that demonstrates the same A + B triple.</p>
                         </div>
-                        <a href="../tools.html" class="bg-sky-400 hover:bg-sky-500 text-white font-bold px-6 py-3 rounded-xl text-sm transition shrink-0 shadow-lg shadow-sky-400/20">
+                        <a href="../tools.html" class="bg-orange-600 hover:bg-orange-600 text-white font-bold px-6 py-3 rounded-xl text-sm transition shrink-0 min-h-[44px] inline-flex items-center">
                             Launch Tools →
                         </a>
                     </div>
@@ -504,7 +504,7 @@ export function buildPublishedArticleHtml(
   <link rel="canonical" href="${canonical}" />
   <meta name="description" content="${escapeHtml(description)}" />
     <title>${escapeHtml(title)} | abcGEO</title>
-    <meta name="theme-color" content="#FF6B4A">
+    <meta name="theme-color" content="#121214">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -527,7 +527,7 @@ ${KEY_TERM_CSS}
   </script>
 ${renderFaqSchema(model)}
 </head>
-<body class="bg-bg-soft-gray text-charcoal-body font-sans antialiased min-h-screen flex flex-col justify-between">
+<body class="theme-deep bg-bg-soft-gray text-charcoal-body font-sans antialiased min-h-screen flex flex-col justify-between">
 ${
   showProgress
     ? `

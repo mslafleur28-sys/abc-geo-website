@@ -116,8 +116,8 @@ export function linkKeyTermsInHtml(
 /** Shared CSS for key-term hover tooltips (preview + published posts). */
 export const KEY_TERM_CSS = `
 .key-term {
-  color: #00566b;
-  border-bottom: 1px dotted rgba(0, 86, 107, 0.55);
+  color: #A5B4FC;
+  border-bottom: 1px dotted rgba(165, 180, 252, 0.55);
   text-decoration: none;
   cursor: help;
   position: relative;
@@ -125,8 +125,8 @@ export const KEY_TERM_CSS = `
 }
 .key-term:hover,
 .key-term:focus-visible {
-  color: #00b4d8;
-  border-bottom-color: #00b4d8;
+  color: #C7D2FE;
+  border-bottom-color: #C7D2FE;
   outline: none;
 }
 .key-term::after {

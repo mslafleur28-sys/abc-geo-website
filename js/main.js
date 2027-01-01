@@ -1,20 +1,20 @@
 /* abcGEO — shared interactions */
 (function () {
   const designTokens = {
-    primaryCoral: '#FF6B4A',
-    hoverAmber: '#FF8C00',
-    aiCyan: '#00B4D8',
-    cyanInk: '#00566B',
-    successTeal: '#00C9A7',
-    tealInk: '#00594E',
+    primaryCoral: '#FF6A48',
+    hoverAmber: '#E85A3C',
+    aiCyan: '#6366F1',
+    cyanInk: '#A5B4FC',
+    successTeal: '#10B981',
+    tealInk: '#10B981',
     errorCrimson: '#EF4444',
-    charcoalBody: '#1A202C',
-    deepSlate: '#2D3748',
-    textMuted: '#64748B',
-    bgCream: '#FAF9F6',
-    bgSoft: '#F4F7F6',
-    bgCleanWhite: '#FFFFFF',
-    border: 'rgba(45, 55, 72, 0.12)',
+    charcoalBody: '#FFFFFF',
+    deepSlate: '#1E1E24',
+    textMuted: '#94A3B8',
+    bgCream: '#121214',
+    bgSoft: '#18181B',
+    bgCleanWhite: '#1E1E24',
+    border: '#2D2D35',
   };
   window.abcGEO = window.abcGEO || {};
   window.abcGEO.designTokens = designTokens;
@@ -143,24 +143,86 @@
     if (initial) activate(initial);
   }
 
+  const siteHeader = document.querySelector('.site-header');
+  const syncHeaderHeight = () => {
+    if (!siteHeader) return;
+    document.documentElement.style.setProperty(
+      '--site-header-h',
+      `${Math.round(siteHeader.getBoundingClientRect().height)}px`
+    );
+  };
+  syncHeaderHeight();
+  window.addEventListener('resize', syncHeaderHeight);
+
   const jumpLinks = Array.from(document.querySelectorAll('.framework-jump a'));
   if (jumpLinks.length) {
     const sections = jumpLinks
       .map((link) => document.querySelector(link.getAttribute('href') || ''))
       .filter(Boolean);
+    const jumpBar = document.querySelector('.framework-jump');
+    let pinnedId = null;
+    let pinUntil = 0;
 
-    const syncJump = () => {
-      const offset = 140;
-      let current = sections[0];
-      sections.forEach((section) => {
-        if (section.getBoundingClientRect().top - offset <= 0) current = section;
-      });
+    const chromeOffset = () => {
+      const headerH = siteHeader ? siteHeader.getBoundingClientRect().height : 72;
+      const jumpH = jumpBar ? jumpBar.getBoundingClientRect().height : 56;
+      return headerH + jumpH + 12;
+    };
+
+    const setActive = (id) => {
       jumpLinks.forEach((link) => {
-        link.classList.toggle('is-active', current && link.getAttribute('href') === `#${current.id}`);
+        const active = link.getAttribute('href') === `#${id}`;
+        link.classList.toggle('is-active', active);
+        if (active) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
       });
     };
 
+    const currentSection = () => {
+      const offset = chromeOffset();
+      let current = sections[0];
+      sections.forEach((section) => {
+        if (section.getBoundingClientRect().top - offset <= 2) current = section;
+      });
+      const last = sections[sections.length - 1];
+      const atBottom =
+        window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4;
+      if (last && atBottom && last.getBoundingClientRect().top < window.innerHeight - 24) {
+        current = last;
+      }
+      return current;
+    };
+
+    const syncJump = () => {
+      if (pinnedId && Date.now() < pinUntil) {
+        setActive(pinnedId);
+        return;
+      }
+      pinnedId = null;
+      const current = currentSection();
+      if (current) setActive(current.id);
+    };
+
+    jumpLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        const id = (link.getAttribute('href') || '').replace('#', '');
+        if (!id) return;
+        pinnedId = id;
+        pinUntil = Date.now() + 900;
+        setActive(id);
+      });
+    });
+
+    if (sections.length && 'IntersectionObserver' in window) {
+      const io = new IntersectionObserver(() => syncJump(), {
+        rootMargin: '-20% 0px -45% 0px',
+        threshold: [0, 0.1, 0.25, 0.5, 1],
+      });
+      sections.forEach((section) => io.observe(section));
+    }
+
     window.addEventListener('scroll', syncJump, { passive: true });
+    window.addEventListener('resize', syncJump);
     syncJump();
   }
 
